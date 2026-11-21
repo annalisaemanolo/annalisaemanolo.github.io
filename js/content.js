@@ -50,7 +50,7 @@ const CONTENT = {
 
   // Data e ora dell'inizio della cerimonia, formato ANNO-MESE-GIORNO T ORE:MINUTI:SECONDI
   // seguito dal fuso orario (+02:00 = ora legale italiana). Serve per il conto alla rovescia.
-  dataISO: "2027-05-29T16:30:00+02:00",
+  dataISO: "2027-05-29T16:00:00+02:00",
 
   // Data scritta come appare nel piè di pagina (nella home è già nell'immagine)
   dataTesto: "29 maggio 2027",
@@ -77,7 +77,7 @@ const CONTENT = {
       nome: "Chiesa di San Savino",
       indirizzo: "Frazione Rezzanello, 29010 Gazzola (PC)",
       ricercaMaps: "Chiesa di San Savino, Rezzanello, Gazzola PC",
-      orario: "ore 16:30",
+      orario: "ore 16:00",
       descrizione: "La cerimonia si terrà nella chiesa di Rezzanello, a pochi minuti d'auto dal castello.",
       parcheggio: "Libero lungo la strada."
     },
@@ -86,7 +86,7 @@ const CONTENT = {
       nome: "Castello di Agazzano",
       indirizzo: "Via del Castello 4, 29010 Agazzano (PC)",
       ricercaMaps: "Castello di Agazzano, Via del Castello 4, Agazzano PC",
-      orario: "dalle 19:00",
+      orario: "dalle 18:30",
       descrizione: "Dopo la cerimonia ci spostiamo al Castello di Agazzano (circa 7 minuti in auto) per aperitivo, cena e festa. Il complesso è composto da due strutture e un ampio giardino-parco a terrazza che si affaccia sulla Val Luretta, terra di vigneti, cantine e vini d'eccellenza. La Rocca unisce l'architettura difensiva medievale all'eleganza della dimora signorile rinascimentale.",
       // Link facoltativo "Scopri di più" mostrato sotto la descrizione
       linkInfo: "https://www.castellidelducato.it/castellidelducato/castello.asp?el=rocca-e-castello-di-agazzano",
@@ -113,7 +113,7 @@ const CONTENT = {
   /* -------------------------------------------------------------------
      GALLERIA FOTO
      Le foto stanno nella cartella img/galleria. Per AGGIUNGERE una foto:
-       1. copia il file (jpg) in img/galleria, es. img/galleria/foto-12.jpg
+       1. copia il file (jpg) in img/galleria, es. img/galleria/foto-14.jpg
           (meglio se non più larga di 1600 px, così la pagina resta veloce);
        2. aggiungi una riga { src: "...", thumb: "...", alt: "..." } in fondo
           all'elenco "foto" qui sotto, con la virgola dopo la riga precedente.
@@ -128,10 +128,11 @@ const CONTENT = {
     titolo: "Qualche foto di noi",
     // Frase sotto il titolo: lascia "" per non mostrarla
     sottotitolo: "",
+    // Le prime tre sono quelle con i bambini (richiesta degli sposi), poi le altre dalla più recente
     foto: [
-      { src: "img/galleria/foto-01.jpg", thumb: "img/galleria/thumb-01.jpg", alt: "Annalisa e Manolo" },
-      { src: "img/galleria/foto-02.jpg", thumb: "img/galleria/thumb-02.jpg", alt: "Annalisa e Manolo" },
-      { src: "img/galleria/foto-03.jpg", thumb: "img/galleria/thumb-03.jpg", alt: "Annalisa e Manolo" },
+      { src: "img/galleria/foto-01.jpg", thumb: "img/galleria/thumb-01.jpg", alt: "Annalisa e Manolo con i bambini" },
+      { src: "img/galleria/foto-02.jpg", thumb: "img/galleria/thumb-02.jpg", alt: "Annalisa e Manolo con i bambini" },
+      { src: "img/galleria/foto-03.jpg", thumb: "img/galleria/thumb-03.jpg", alt: "Annalisa e Manolo con i bambini" },
       { src: "img/galleria/foto-04.jpg", thumb: "img/galleria/thumb-04.jpg", alt: "Annalisa e Manolo" },
       { src: "img/galleria/foto-05.jpg", thumb: "img/galleria/thumb-05.jpg", alt: "Annalisa e Manolo" },
       { src: "img/galleria/foto-06.jpg", thumb: "img/galleria/thumb-06.jpg", alt: "Annalisa e Manolo" },
@@ -139,7 +140,9 @@ const CONTENT = {
       { src: "img/galleria/foto-08.jpg", thumb: "img/galleria/thumb-08.jpg", alt: "Annalisa e Manolo" },
       { src: "img/galleria/foto-09.jpg", thumb: "img/galleria/thumb-09.jpg", alt: "Annalisa e Manolo" },
       { src: "img/galleria/foto-10.jpg", thumb: "img/galleria/thumb-10.jpg", alt: "Annalisa e Manolo" },
-      { src: "img/galleria/foto-11.jpg", thumb: "img/galleria/thumb-11.jpg", alt: "Annalisa e Manolo" }
+      { src: "img/galleria/foto-11.jpg", thumb: "img/galleria/thumb-11.jpg", alt: "Annalisa e Manolo" },
+      { src: "img/galleria/foto-12.jpg", thumb: "img/galleria/thumb-12.jpg", alt: "Annalisa e Manolo" },
+      { src: "img/galleria/foto-13.jpg", thumb: "img/galleria/thumb-13.jpg", alt: "Annalisa e Manolo" }
     ]
   },
 
@@ -154,25 +157,25 @@ const CONTENT = {
     introduzione: "Ecco come trascorreremo insieme la giornata: la cerimonia a Rezzanello, poi tutti al Castello di Agazzano.",
     tappe: [
       {
-        ora: "16:30",
+        ora: "16:00",
         titolo: "Cerimonia",
         descrizione: "",
         luogo: "Chiesa di San Savino, Rezzanello"
       },
       {
-        ora: "19:00",
+        ora: "18:30",
         titolo: "Aperitivo",
         descrizione: "",
         luogo: "Castello di Agazzano"
       },
       {
-        ora: "20:30",
+        ora: "20:00",
         titolo: "Cena",
         descrizione: "",
         luogo: "Castello di Agazzano"
       },
       {
-        ora: "22:30",
+        ora: "22:00",
         titolo: "Taglio della torta e festa",
         descrizione: "",
         luogo: "Castello di Agazzano"
@@ -283,7 +286,7 @@ const CONTENT = {
     domande: [
       {
         domanda: "Dove si svolge la cerimonia? E il ricevimento?",
-        risposta: "La cerimonia è alle 16:30 nella Chiesa di San Savino a Rezzanello (Gazzola). Aperitivo, cena e festa sono al Castello di Agazzano, a circa 7 minuti in auto dalla chiesa."
+        risposta: "La cerimonia è alle 16:00 nella Chiesa di San Savino a Rezzanello (Gazzola). Aperitivo, cena e festa sono al Castello di Agazzano, a circa 7 minuti in auto dalla chiesa."
       },
       {
         domanda: "I bambini sono invitati?",
@@ -420,11 +423,6 @@ const CONTENT = {
         nome: "Manolo",
         ruolo: "Lo sposo",
         telefono: "366 7868441"
-      },
-      {
-        nome: "Dania",
-        ruolo: "Testimone",
-        telefono: "348 9203138"
       }
     ]
   }
