@@ -113,7 +113,7 @@ const CONTENT = {
   /* -------------------------------------------------------------------
      GALLERIA FOTO
      Le foto stanno nella cartella img/galleria. Per AGGIUNGERE una foto:
-       1. copia il file (jpg) in img/galleria, es. img/galleria/foto-14.jpg
+       1. copia il file (jpg) in img/galleria, es. img/galleria/foto-11.jpg?g=3
           (meglio se non più larga di 1600 px, così la pagina resta veloce);
        2. aggiungi una riga { src: "...", thumb: "...", alt: "..." } in fondo
           all'elenco "foto" qui sotto, con la virgola dopo la riga precedente.
@@ -128,21 +128,18 @@ const CONTENT = {
     titolo: "Qualche foto di noi",
     // Frase sotto il titolo: lascia "" per non mostrarla
     sottotitolo: "",
-    // Le prime tre sono quelle con i bambini (richiesta degli sposi), poi le altre dalla più recente
+    // In ordine cronologico (dalla più vecchia alla più recente, secondo data e ora nel nome del file WhatsApp)
     foto: [
-      { src: "img/galleria/foto-01.jpg", thumb: "img/galleria/thumb-01.jpg", alt: "Annalisa e Manolo con i bambini" },
-      { src: "img/galleria/foto-02.jpg", thumb: "img/galleria/thumb-02.jpg", alt: "Annalisa e Manolo con i bambini" },
-      { src: "img/galleria/foto-03.jpg", thumb: "img/galleria/thumb-03.jpg", alt: "Annalisa e Manolo con i bambini" },
-      { src: "img/galleria/foto-04.jpg", thumb: "img/galleria/thumb-04.jpg", alt: "Annalisa e Manolo" },
-      { src: "img/galleria/foto-05.jpg", thumb: "img/galleria/thumb-05.jpg", alt: "Annalisa e Manolo" },
-      { src: "img/galleria/foto-06.jpg", thumb: "img/galleria/thumb-06.jpg", alt: "Annalisa e Manolo" },
-      { src: "img/galleria/foto-07.jpg", thumb: "img/galleria/thumb-07.jpg", alt: "Annalisa e Manolo" },
-      { src: "img/galleria/foto-08.jpg", thumb: "img/galleria/thumb-08.jpg", alt: "Annalisa e Manolo" },
-      { src: "img/galleria/foto-09.jpg", thumb: "img/galleria/thumb-09.jpg", alt: "Annalisa e Manolo" },
-      { src: "img/galleria/foto-10.jpg", thumb: "img/galleria/thumb-10.jpg", alt: "Annalisa e Manolo" },
-      { src: "img/galleria/foto-11.jpg", thumb: "img/galleria/thumb-11.jpg", alt: "Annalisa e Manolo" },
-      { src: "img/galleria/foto-12.jpg", thumb: "img/galleria/thumb-12.jpg", alt: "Annalisa e Manolo" },
-      { src: "img/galleria/foto-13.jpg", thumb: "img/galleria/thumb-13.jpg", alt: "Annalisa e Manolo" }
+      { src: "img/galleria/foto-01.jpg?g=3", thumb: "img/galleria/thumb-01.jpg?g=3", alt: "Annalisa e Manolo" },
+      { src: "img/galleria/foto-02.jpg?g=3", thumb: "img/galleria/thumb-02.jpg?g=3", alt: "Annalisa e Manolo" },
+      { src: "img/galleria/foto-03.jpg?g=3", thumb: "img/galleria/thumb-03.jpg?g=3", alt: "Annalisa e Manolo" },
+      { src: "img/galleria/foto-04.jpg?g=3", thumb: "img/galleria/thumb-04.jpg?g=3", alt: "Annalisa e Manolo" },
+      { src: "img/galleria/foto-05.jpg?g=3", thumb: "img/galleria/thumb-05.jpg?g=3", alt: "Annalisa e Manolo" },
+      { src: "img/galleria/foto-06.jpg?g=3", thumb: "img/galleria/thumb-06.jpg?g=3", alt: "Annalisa e Manolo" },
+      { src: "img/galleria/foto-07.jpg?g=3", thumb: "img/galleria/thumb-07.jpg?g=3", alt: "Annalisa e Manolo" },
+      { src: "img/galleria/foto-08.jpg?g=3", thumb: "img/galleria/thumb-08.jpg?g=3", alt: "Annalisa e Manolo" },
+      { src: "img/galleria/foto-09.jpg?g=3", thumb: "img/galleria/thumb-09.jpg?g=3", alt: "Annalisa e Manolo" },
+      { src: "img/galleria/foto-10.jpg?g=3", thumb: "img/galleria/thumb-10.jpg?g=3", alt: "Annalisa e Manolo" }
     ]
   },
 
