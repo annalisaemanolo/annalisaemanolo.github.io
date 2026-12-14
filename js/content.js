@@ -307,7 +307,7 @@ const CONTENT = {
       },
       {
         domanda: "Entro quando devo confermare?",
-        risposta: "Vi chiediamo di confermare la presenza entro il 31 gennaio 2027 tramite il modulo in questo sito."
+        risposta: "Vi chiediamo di confermare la presenza entro il 28 febbraio 2027 tramite il modulo in questo sito."
       },
       {
         domanda: "Come possiamo condividere le foto della festa?",
@@ -351,8 +351,8 @@ const CONTENT = {
     titolo: "Conferma la tua presenza",
     introduzione: "Compila il modulo entro la data indicata: ci aiuterai a organizzare tutto al meglio.",
     // Data limite per confermare, formato ANNO-MESE-GIORNO
-    scadenzaISO: "2027-01-31",
-    scadenzaTesto: "31 gennaio 2027",
+    scadenzaISO: "2027-02-28",
+    scadenzaTesto: "28 febbraio 2027",
 
     // Numero massimo di persone (compilatore incluso) che si possono inserire
     // in una sola conferma con il pulsante "Aggiungi partner / familiare".
