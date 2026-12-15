@@ -58,11 +58,11 @@ Se dopo una modifica il sito mostra la scritta *"il file js/content.js non è st
 
 | Blocco | Cosa controlla |
 |---|---|
-| `password` | La parola d'ordine per entrare nel sito (vedi A.6) |
+| `password` | La parola d'ordine per entrare nel sito. Ora è vuota: il sito si apre senza chiedere nulla (vedi A.6) |
 | `scriptUrl` | L'indirizzo che riceve le conferme (vedi punto B) |
 | `fotoScriptUrl` | L'indirizzo del secondo script, quello che riceve le foto degli ospiti (vedi punto G) |
 | `nomi` | I nomi degli sposi come compaiono nel cancello d'ingresso, nel menu e nel piè di pagina. Nella home i nomi sono già scritti nell'immagine `img/save-the-date.jpg` |
-| `dataISO` | Data e ora della cerimonia, per il conto alla rovescia. Formato: `"2027-05-29T16:30:00+02:00"` (anno-mese-giorno **T** ore:minuti:secondi, poi `+02:00` = ora italiana legale) |
+| `dataISO` | Data e ora della cerimonia, per il conto alla rovescia. Formato: `"2027-05-29T16:00:00+02:00"` (anno-mese-giorno **T** ore:minuti:secondi, poi `+02:00` = ora italiana legale) |
 | `dataTesto` | La data scritta "in italiano", usata nel piè di pagina (nella home la data è già nell'immagine) |
 | `luogo` | `nomeBreve` è la prima riga sotto l'immagine della home ("Cerimonia · Chiesa di San Savino, Rezzanello"). Il castello e la data non vanno ripetuti qui: sono già nell'immagine |
 | `luoghi` | Le due schede della sezione "Location": `cerimonia` (chiesa di Rezzanello) e `ricevimento` (Castello di Agazzano). Per ognuna: `etichetta`, `nome`, `indirizzo`, `orario`, `descrizione`, `parcheggio` e `ricercaMaps`. **Per cambiare una mappa modifica `ricercaMaps`**: è il testo che viene cercato su Google Maps (es. `"Chiesa di San Savino, Rezzanello, Gazzola PC"`), lo stesso che useresti nella casella di ricerca di Maps |
@@ -110,19 +110,19 @@ Stesso metodo del punto A.4, nel blocco `faq` → `domande`:
 
 Allo stesso modo puoi aggiungere tappe nel `programma` o persone nei `contatti`.
 
-### A.6 Cambiare la password
+### A.6 Password del sito (ora disattivata)
 
-Trova la riga:
+Il sito si apre **senza parola d'ordine**: in `content.js` la riga è
 
 ```js
-password: "agazzano2027",
+password: "",
 ```
 
-e sostituisci `agazzano2027` con la parola che preferisci (maiuscole/minuscole non contano). **Scrivi la stessa parola sugli inviti.**
+Se in futuro vuoi rimetterla, scrivi una parola tra le virgolette, ad esempio `password: "agazzano2027",` (maiuscole/minuscole non contano) e **scrivi la stessa parola sugli inviti**. Per toglierla di nuovo lascia le virgolette vuote.
 
 ### A.7 Cambiare la data di scadenza delle conferme
 
-Nel blocco `rsvp` modifica sia `scadenzaISO` (formato `"2027-01-31"`) sia `scadenzaTesto` (`"31 gennaio 2027"`). Ricorda di aggiornare anche la risposta alla FAQ "Entro quando devo confermare?".
+Nel blocco `rsvp` modifica sia `scadenzaISO` (formato `"2027-02-28"`) sia `scadenzaTesto` (`"28 febbraio 2027"`). Ricorda di aggiornare anche la risposta alla FAQ "Entro quando devo confermare?".
 
 ### A.8 Cambiare l'immagine della home
 
@@ -329,13 +329,15 @@ Note:
 
 - La mappa e i caratteri eleganti si caricano da internet: senza connessione la mappa resta vuota e i caratteri sono quelli di sistema.
 - Il modulo funziona anche da computer, se hai già fatto il punto B. Finché `scriptUrl` non è impostato, al clic su "Invia" compare l'avviso *"Form non ancora collegato"*.
-- La password resta memorizzata finché non chiudi la scheda del browser.
+- Se è impostata una password (vedi A.6), resta memorizzata finché non chiudi la scheda del browser.
 
 ---
 
-## F. ⚠ Avvertenza sulla password
+## F. ⚠ Avvertenza sulla riservatezza
 
-La protezione con password serve a tenere lontani i **visitatori occasionali** e i motori di ricerca, non è una vera misura di sicurezza:
+Il sito è **aperto a chiunque abbia l'indirizzo**: la password è stata tolta (vedi A.6). Il sito chiede ai motori di ricerca di non indicizzarlo, quindi non dovrebbe comparire su Google, ma chi riceve il link può vedere tutto, compresi i numeri di telefono e l'IBAN.
+
+Anche rimettendo la password, la protezione terrebbe lontani solo i **visitatori occasionali**, non è una vera misura di sicurezza:
 
 - la password è scritta nel file `js/content.js`, che chiunque un po' esperto può leggere;
 - le pagine sono comunque pubbliche su GitHub.
@@ -343,7 +345,6 @@ La protezione con password serve a tenere lontani i **visitatori occasionali** e
 Per questo motivo:
 
 - **non mettere nel sito dati sensibili** (documenti, indirizzi di casa privati, ecc.). L'IBAN della lista nozze è un dato che normalmente si condivide, ma valuta tu;
-- **stampa la password sull'invito** (es. *"Tutte le informazioni su annalisaemanolo.it – parola d'ordine: agazzano2027"*);
 - le risposte al modulo invece sono al sicuro: vengono salvate solo nel tuo foglio Google privato. Tieni però presente che l'indirizzo che riceve le conferme è pubblico, quindi nel foglio potrebbero comparire righe indesiderate o di disturbo: dai un'occhiata al foglio prima di contare gli invitati.
 
 ---

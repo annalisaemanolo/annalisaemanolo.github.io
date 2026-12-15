@@ -9,12 +9,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Allura&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=10">
+  <link rel="stylesheet" href="css/style.css?v=11">
 </head>
 <body>
 
-  <!-- ===== CANCELLO PASSWORD ===== -->
-  <div id="gate" class="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+  <!-- ===== CANCELLO PASSWORD (nascosto: compare solo se in content.js c'è una password) ===== -->
+  <div id="gate" class="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title" hidden>
     <form id="gate-form" class="gate__box" novalidate>
       <p class="gate__names" id="gate-names"></p>
       <h1 id="gate-title" class="gate__title">Inserisci la parola d'ordine scritta sull'invito</h1>
@@ -25,8 +25,8 @@
     </form>
   </div>
 
-  <!-- ===== SITO (nascosto finché non si sblocca) ===== -->
-  <div id="site" class="site" hidden>
+  <!-- ===== SITO ===== -->
+  <div id="site" class="site">
 
     <header class="nav" id="nav">
       <a href="#home" class="nav__brand" id="nav-brand"></a>
@@ -249,7 +249,7 @@
     <button type="button" class="lightbox__freccia lightbox__freccia--succ" id="lightbox-succ" aria-label="Foto successiva">&rsaquo;</button>
   </div>
 
-  <script src="js/content.js?v=10"></script>
-  <script src="js/main.js?v=10"></script>
+  <script src="js/content.js?v=11"></script>
+  <script src="js/main.js?v=11"></script>
 </body>
 </html>

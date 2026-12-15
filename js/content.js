@@ -23,8 +23,10 @@ const CONTENT = {
      ACCESSO AL SITO
      ------------------------------------------------------------------- */
 
-  // Parola d'ordine da scrivere sull'invito. Maiuscole/minuscole non contano.
-  password: "agazzano2027",
+  // Parola d'ordine per entrare nel sito. Ora è VUOTA: il sito si apre subito,
+  // senza chiedere nulla. Per rimetterla scrivi una parola tra le virgolette,
+  // ad esempio "agazzano2027" (maiuscole/minuscole non contano).
+  password: "",
 
   // Indirizzo del modulo Google Apps Script che riceve le conferme (vedi GUIDA.md, punto B).
   // Finché resta "INCOLLA_QUI_URL_APPS_SCRIPT" il modulo NON invia nulla.

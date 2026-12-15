@@ -53,6 +53,14 @@
       site.removeAttribute('hidden');
     }
 
+    // Nessuna parola d'ordine in content.js: il sito è aperto a tutti.
+    // (Nell'HTML il cancello parte nascosto e il sito visibile.)
+    var corretta = String(CONTENT.password || '').trim().toLowerCase();
+    if (!corretta) {
+      unlock();
+      return;
+    }
+
     var sbloccato = false;
     try { sbloccato = sessionStorage.getItem(SESSION_KEY) === '1'; } catch (e) { /* storage non disponibile */ }
     if (sbloccato) {
@@ -60,10 +68,13 @@
       return;
     }
 
+    // C'è una parola d'ordine e l'ospite non è ancora entrato: mostra il cancello
+    site.setAttribute('hidden', '');
+    gate.removeAttribute('hidden');
+
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();
       var tentativo = (input.value || '').trim().toLowerCase();
-      var corretta = String(CONTENT.password || '').trim().toLowerCase();
       if (tentativo && tentativo === corretta) {
         try { sessionStorage.setItem(SESSION_KEY, '1'); } catch (e) { /* ignora */ }
         error.textContent = '';
